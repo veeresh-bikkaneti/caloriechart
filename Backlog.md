@@ -48,3 +48,19 @@ Status per story from `docs/PRD.md`. Values: **Not started** / **In progress** /
 | F1.2 Email is read-only | Done | `pages/Profile.tsx` |
 | F2.1 Export my data | Not started | |
 | F2.2 Delete my account | Not started | |
+
+## Epic: Architecture & Hardening
+
+| Story | Status | Notes |
+|---|---|---|
+| H1.1 Publish a clean code snapshot to GitHub | Done | Branch `feature/initial-import`; PR waits on `main` being seeded |
+| H1.2 Require a verified token on every API route and proxy | Not started | Next routes trust `x-user-id` or a URL/body `userId`; vision-proxy has no auth |
+| H1.3 Run guardrails before an entry is saved | Not started | `Dashboard.tsx` evaluates only after `addFoodToLog` |
+| H1.4 Use one guardrail engine that checks ingredients for allergens | Not started | `lib/guardrails.ts` checks the product name only |
+| H1.5 Fix offline sync so deletes and queued writes are not lost | Not started | client ID sent on delete; queue overwritten during replay |
+| H1.6 Make lint, type checks and C# API tests pass | Not started | API tests need Postgres on 5432 |
+| H1.7 Untrack IDE, database and generated files; tidy the root | Not started | `.vs/`, `*.db`, `graphify-out/`, loose test scripts |
+| H2.1 Choose the canonical stack and approve the target design | In progress | Blocks H2.2 to H2.4 |
+| H2.2 Split the web app into a shell and feature microfrontends | Not started | After H2.1 |
+| H2.3 Split the backend into services with Clean Architecture layers | Not started | After H2.1 |
+| H2.4 Connect services with domain events behind an event-bus port | Not started | After H2.3 |
