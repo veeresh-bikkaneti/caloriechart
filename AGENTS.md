@@ -8,7 +8,7 @@ The single source of rules for every coding agent. Short on purpose: the knowled
 3. `docs/PROJECT_TRACKER.md` and `Backlog.md`. No work without a story.
 
 ## Precedence
-Law and platform rules, then the owner's explicit instruction for this task, then this file, then `CLAUDE.md`, `.claude/rules/GEMINI.md` and any skill or plugin. If two clash, the stricter one wins. Say so out loud.
+Law and platform rules, then the owner's explicit instruction for this task, then this file, then `CLAUDE.md`, `.claude/rules/GEMINI.md` (if present) and any skill or plugin. If two clash, the stricter one wins. Say so out loud.
 
 ## Stay in your lane
 - **One story per branch and PR.** Never commit to `main`, never merge, approve or enable auto-merge.
@@ -19,6 +19,11 @@ Law and platform rules, then the owner's explicit instruction for this task, the
 - **Don't build on a draft.** Pages marked `status: target` describe code that doesn't exist yet.
 - **Don't grade your own homework.** Whoever writes a risky change is not its only reviewer.
 - Stop and ask before deleting, publishing, adding a dependency or installing a skill.
+
+## Everyday habits
+- **Tracker moves with the work.** Mark the row In progress before you start and Done in the same edit that finishes it. A new row needs a story in `Backlog.md` first.
+- **Skills:** if a skill matches the job (planning, bugs, QA, review, shipping), use it.
+- **Graphify, only if `graphify-out/` exists:** read `GRAPH_REPORT.md` before a new phase, ask `graphify query "<question>"` for codebase questions, and run `graphify update .` after code changes.
 
 ## Architecture
 - Dependencies point inward: Api → Infrastructure → Application → Domain.

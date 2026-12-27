@@ -6,7 +6,7 @@ edit that finishes it (Done) — never in a later cleanup pass.
 
 ## Currently in progress
 
-H2.1: waiting on the canonical stack choice. Earlier notes follow.
+H2.1: stack A chosen; waiting on design approval (PR #11). Earlier notes follow.
 
 None. Last batch (D2.6 calorie floor, D2.7 goal-configurable macro thresholds,
 D2.8 budget weekly rollover) landed. D2.9 RED-S is blocked on `UserProfile.fatFreeMassKg`.
