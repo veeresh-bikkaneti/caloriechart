@@ -1,7 +1,7 @@
 # Design: React shell + C# services
 
 **Date:** 2026-12-27
-**Status:** Draft, waiting for owner approval (story H2.1)
+**Status:** Approved by owner 2026-12-27 (ADR 0002); section 11 still open
 **Supersedes:** parts of `2026-07-03-nutritrack-v2-clean-architecture-design.md` (see section 12)
 
 ## 1. Why we're doing this
@@ -220,7 +220,7 @@ Each phase is its own plan and pull request (or a few). Each ends with green che
 ## 9. Testing
 
 - Domain: unit tests for every guardrail, including "unknown" and override rules.
-- API: integration tests with Testcontainers Postgres (and RabbitMQ from phase 3), so nobody needs a local database running.
+- API: integration tests with Testcontainers Postgres (and RabbitMQ from phase 3), so nobody needs a local database running. (The API tests have this wired but ignore it today; phase 0 fixes that.)
 - Events: publish twice, deliver out of order, kill the broker mid-write.
 - Frontend: Vitest per remote; a contract test against the API's OpenAPI file.
 - End to end: Playwright for register → log → blocked → dashboard, plus one offline-then-sync run.
