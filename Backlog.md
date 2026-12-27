@@ -71,3 +71,5 @@ Status per story from `docs/PRD.md`. Values: **Not started** / **In progress** /
 | H4.2 Move the C# solution to .NET 10 | Not started | Phase 0, `docs/plans/2026-12-27-phase-0-safety-net.md` |
 | H4.3 Lint green for the React app | Not started | Phase 0, `docs/plans/2026-12-27-phase-0-safety-net.md` |
 | H4.4 CI builds and tests kept code on every PR | Not started | Phase 0, `docs/plans/2026-12-27-phase-0-safety-net.md` |
+| H5.1 Android app built with .NET MAUI | Not started | Choose the approach, then amend the design |
+| H5.2 Modern, responsive, accessible web UI on phone and desktop | Not started | Follows `DESIGN.md`; applies to every microfrontend |

@@ -70,3 +70,5 @@ Next candidate: **O2.3 allergy declaration UI** (Not started).
 | Architecture & Hardening | Phase 0 Safety Net | H4.2 Move the C# solution to .NET 10 | see phase 0 plan | Not started | Backend | 2026-12-27 |
 | Architecture & Hardening | Phase 0 Safety Net | H4.3 Lint green for the React app | see phase 0 plan | Not started | UI | 2026-12-27 |
 | Architecture & Hardening | Phase 0 Safety Net | H4.4 CI builds and tests kept code on every PR | see phase 0 plan | Not started | Infra | 2026-12-27 |
+| Architecture & Hardening | Android and Web UI | H5.1 Android app built with .NET MAUI | Choose the approach, then amend the design | Not started | UI | 2026-12-27 |
+| Architecture & Hardening | Android and Web UI | H5.2 Modern, responsive, accessible web UI on phone and desktop | Follows `DESIGN.md`; applies to every microfrontend | Not started | UI | 2026-12-27 |
