@@ -1,0 +1,236 @@
+{
+  "running_5mph": {
+    "id": "running_5mph",
+    "name": "Running (5 mph)",
+    "mets": 9.8,
+    "category": "cardio",
+    "description": "Jogging at a moderate pace",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "running_6mph": {
+    "id": "running_6mph",
+    "name": "Running (6 mph)",
+    "mets": 11.8,
+    "category": "cardio",
+    "description": "Running at a brisk pace",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "running_8mph": {
+    "id": "running_8mph",
+    "name": "Running (8 mph)",
+    "mets": 15.8,
+    "category": "cardio",
+    "description": "Running at a fast pace",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "cycling_moderate": {
+    "id": "cycling_moderate",
+    "name": "Cycling (moderate pace)",
+    "mets": 7.5,
+    "category": "cardio",
+    "description": "Stationary or outdoor cycling at moderate intensity",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "cycling_vigorous": {
+    "id": "cycling_vigorous",
+    "name": "Cycling (vigorous pace)",
+    "mets": 12.5,
+    "category": "cardio",
+    "description": "High-intensity cycling",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "walking_3mph": {
+    "id": "walking_3mph",
+    "name": "Walking (3 mph)",
+    "mets": 3.5,
+    "category": "cardio",
+    "description": "Leisurely walking",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "walking_4mph": {
+    "id": "walking_4mph",
+    "name": "Walking (4 mph)",
+    "mets": 5.0,
+    "category": "cardio",
+    "description": "Brisk walking",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "swimming_freestyle": {
+    "id": "swimming_freestyle",
+    "name": "Swimming (freestyle, moderate)",
+    "mets": 8.0,
+    "category": "cardio",
+    "description": "Swimming at a steady pace",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "elliptical": {
+    "id": "elliptical",
+    "name": "Elliptical machine",
+    "mets": 6.0,
+    "category": "cardio",
+    "description": "Moderate intensity on elliptical",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "jump_rope": {
+    "id": "jump_rope",
+    "name": "Jump rope",
+    "mets": 12.3,
+    "category": "cardio",
+    "description": "High-intensity jumping",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "bench_press": {
+    "id": "bench_press",
+    "name": "Bench press",
+    "mets": 6.0,
+    "category": "strength",
+    "description": "Barbell or dumbbell bench press",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "squats": {
+    "id": "squats",
+    "name": "Squats",
+    "mets": 5.5,
+    "category": "strength",
+    "description": "Barbell or bodyweight squats",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "deadlift": {
+    "id": "deadlift",
+    "name": "Deadlifts",
+    "mets": 6.0,
+    "category": "strength",
+    "description": "Barbell deadlifts",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "pull_ups": {
+    "id": "pull_ups",
+    "name": "Pull-ups",
+    "mets": 7.3,
+    "category": "strength",
+    "description": "Bodyweight pull-ups",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "push_ups": {
+    "id": "push_ups",
+    "name": "Push-ups",
+    "mets": 3.8,
+    "category": "strength",
+    "description": "Bodyweight push-ups",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "dumbbell_rows": {
+    "id": "dumbbell_rows",
+    "name": "Dumbbell rows",
+    "mets": 5.0,
+    "category": "strength",
+    "description": "Single or double-arm dumbbell rows",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "kettlebell_swing": {
+    "id": "kettlebell_swing",
+    "name": "Kettlebell swings",
+    "mets": 8.0,
+    "category": "strength",
+    "description": "High-repetition kettlebell swings",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "planks": {
+    "id": "planks",
+    "name": "Planks",
+    "mets": 3.5,
+    "category": "strength",
+    "description": "Static plank hold",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "yoga": {
+    "id": "yoga",
+    "name": "Yoga (moderate intensity)",
+    "mets": 2.5,
+    "category": "flexibility",
+    "description": "Hatha or vinyasa yoga",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "stretching": {
+    "id": "stretching",
+    "name": "Stretching (light)",
+    "mets": 2.3,
+    "category": "flexibility",
+    "description": "Gentle static stretching",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "pilates": {
+    "id": "pilates",
+    "name": "Pilates",
+    "mets": 3.0,
+    "category": "flexibility",
+    "description": "Pilates mat or reformer",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "basketball": {
+    "id": "basketball",
+    "name": "Basketball",
+    "mets": 8.0,
+    "category": "sports",
+    "description": "Casual or competitive basketball",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "tennis": {
+    "id": "tennis",
+    "name": "Tennis",
+    "mets": 7.3,
+    "category": "sports",
+    "description": "Casual or competitive tennis",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "soccer": {
+    "id": "soccer",
+    "name": "Soccer",
+    "mets": 7.0,
+    "category": "sports",
+    "description": "Recreational or competitive soccer",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "hiking": {
+    "id": "hiking",
+    "name": "Hiking (moderate)",
+    "mets": 6.0,
+    "category": "sports",
+    "description": "Trail hiking on moderate terrain",
+    "createdAt": 0,
+    "updatedAt": 0
+  },
+  "rock_climbing": {
+    "id": "rock_climbing",
+    "name": "Rock climbing",
+    "mets": 8.8,
+    "category": "sports",
+    "description": "Indoor or outdoor rock climbing",
+    "createdAt": 0,
+    "updatedAt": 0
+  }
+}

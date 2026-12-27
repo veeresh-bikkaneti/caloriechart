@@ -1,0 +1,20 @@
+graph TD
+  A["Onboarding Chat (user)<br/>allergies, diet, goals, habits"] -->|LLM call| B["UserProfile + first Memory created"]
+
+  B --> C["Daily Logging (user, daily)<br/>barcode / photo / manual"]
+  C --> D["food_logs<br/>(actuals)"]
+
+  D --> E["Weekly Scrum Chat (user)<br/>'how'd this week go?'"]
+  E -->|LLM extracts deltas| F["Memory updated<br/>adherence, mood, workout/sleep, preferences"]
+
+  F --> G{"AiCallPolicy:<br/>did anything change?"}
+  G -->|no| H["Skip LLM call - reuse last plan"]
+  G -->|yes| I["Plan Draft Generation<br/>ILLMProvider + candidates"]
+  I --> J["IBudgetTracker records cost"]
+
+  J --> K["Hard-Safety Filter (deterministic)<br/>allergy/diet check - fails closed"]
+  H --> L
+
+  K --> L["Plan Review (user)<br/>approve/swap on week strip"]
+  L --> M["Grocery List generated"]
+  M -->|next week| C

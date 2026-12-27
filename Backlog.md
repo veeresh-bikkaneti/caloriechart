@@ -1,0 +1,50 @@
+# Backlog
+
+Status per story from `docs/PRD.md`. Values: **Not started** / **In progress** / **Done**.
+
+## Epic: Onboarding
+
+| Story | Status | Notes |
+|---|---|---|
+| O1.1 Register with email and password | Done | `pages/Register.tsx` |
+| O1.2 Reject invalid registration input | Done | `pages/Register.tsx` |
+| O2.1 Capture physical stats and goal at signup | Done | TDEE/macro calc in `lib/nutrition-calculator.ts` |
+| O2.2 Select a fitness goal | Done | goal field wired to macro targets |
+| O2.3 Declare allergies | Not started | type field exists (`UserProfile.allergies`), no registration UI |
+
+## Epic: Daily Loop
+
+| Story | Status | Notes |
+|---|---|---|
+| D1.1 Scan a barcode to identify food | Done | `components/scanner/Scanner.tsx` |
+| D1.2 Log a scanned food item | Done | `addFoodToLog` in `store/useStore.ts` |
+| D1.3 Handle unrecognized barcodes | Done | `getProductByBarcode` returns null on 404 |
+| D2.1 Block on allergy match | Done | `lib/guardrails.ts` checkAllergy |
+| D2.2 Warn on macro overage | Done | `lib/guardrails.ts` checkMacro |
+| D2.3 Block on severe macro overage | Done | `lib/guardrails.ts` checkMacro |
+| D2.4 Flag budget overage without blocking | Done | `lib/guardrails.ts` checkBudget — note: D2.8 extended this with a block tier when both daily and weekly caps are exceeded |
+| D2.5 Block single meal exceeding daily target | Done | `lib/guardrails.ts` checkTimeline |
+| D2.6 Minimum daily kcal floor guardrail | Done | `checkCalorieFloor` warns (not blocks) when total+pending < gender floor; Proposed: 1200 kcal female / 1500 kcal male (2013 AHA/ACC/TOS); fires on every partial day — trigger condition (end-of-day?) open for RD |
+| D2.7 Goal-configurable macro overage thresholds | Done | `MACRO_THRESHOLDS` per goal: maintain Proposed 10%/25%, bulk Proposed 50%/no-warn, cut Proposed DECISION REQUIRED (maintain fallback); all constants tagged `Proposed:` |
+| D2.8 Budget weekly-rollover guardrail | Done | `checkBudget`: under daily → pass; over daily + under weekly → warning; over both → block; `weeklyBudgetUSD` added to `UserProfile`; caller supplies `GuardrailContext.weeklySpentUSD` (prior-days-in-ISO-week) |
+| D2.9 RED-S energy availability floor | Not started | **Blocked** — needs `UserProfile.fatFreeMassKg` (or body-fat estimate). Threshold: 30 kcal/kg FFM/day validated for female athletes; male threshold unsettled — do not hard-code one value. Re-scope when FFM field lands. |
+| D2.10 Fitness timeline linear-pace check | Done | `checkFitnessTimeline` in `lib/guardrails.ts` — warn-only ratio check (actualRate / plannedRate); no-op when fewer than N weight entries (Proposed: N=3); planned rate from ACSM recs (Proposed: 0.75 kg/wk cut, 0.375 kg/wk bulk); maintain goal skipped. Warn fires when actualRate < plannedRate × 0.25 (Proposed). Caller supplies `GuardrailContext.weightHistory`. |
+| D3.1 Macro ring updates after logging | Done | `components/dashboard/MacroRing.tsx` |
+| D3.2 GuardrailRow shows status per entry | Done | `components/dashboard/GuardrailRow.tsx` |
+
+## Epic: Progress
+
+| Story | Status | Notes |
+|---|---|---|
+| P1.1 Log a weight entry | Not started | no weight state in store, no page |
+| P1.2 See a weight trend chart | Not started | depends on P1.1 |
+| P2.1 See past days' macro totals | Not started | no history view, only "today" in store |
+
+## Epic: Profile
+
+| Story | Status | Notes |
+|---|---|---|
+| F1.1 Edit physical stats and goal | Done | `pages/Profile.tsx` |
+| F1.2 Email is read-only | Done | `pages/Profile.tsx` |
+| F2.1 Export my data | Not started | |
+| F2.2 Delete my account | Not started | |

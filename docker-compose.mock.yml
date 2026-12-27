@@ -1,0 +1,30 @@
+services:
+  mock-api:
+    build:
+      context: ./mock-api
+      dockerfile: Dockerfile
+    container_name: nutritrack-mock-api
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    networks:
+      - nutritrack-mock-network
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nutritrack-frontend-mock
+    restart: unless-stopped
+    ports:
+      - "5173:5173"
+    environment:
+      VITE_OFF_API_URL: http://mock-api:3001/api/v2
+    depends_on:
+      - mock-api
+    networks:
+      - nutritrack-mock-network
+
+networks:
+  nutritrack-mock-network:
+    driver: bridge

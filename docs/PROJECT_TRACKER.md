@@ -1,0 +1,52 @@
+# Project Tracker
+
+Live status board. Every row traces to a Story in `docs/PRD.md` / `Backlog.md`.
+Update the row for a task the moment you start it (In progress) and the same
+edit that finishes it (Done) — never in a later cleanup pass.
+
+## Currently in progress
+
+None. Last batch (D2.6 calorie floor, D2.7 goal-configurable macro thresholds,
+D2.8 budget weekly rollover) landed. D2.9 RED-S is blocked on `UserProfile.fatFreeMassKg`.
+Next candidate: **O2.3 allergy declaration UI** (Not started).
+
+## Board
+
+| Epic | Feature | Story | Task | Status | Layer | Last updated |
+|---|---|---|---|---|---|---|
+| Onboarding | Account Registration | O1.1 Register w/ email+password | `pages/Register.tsx` | Done | UI | 2026-07-21 |
+| Onboarding | Account Registration | O1.2 Reject invalid input | `pages/Register.tsx` validation | Done | UI | 2026-07-21 |
+| Onboarding | Initial Profile Setup | O2.1 Capture stats+goal | TDEE/macro calc `lib/nutrition-calculator.ts` | Done | Backend | 2026-07-21 |
+| Onboarding | Initial Profile Setup | O2.2 Select fitness goal | goal → macro targets | Done | Backend | 2026-07-21 |
+| Onboarding | Initial Profile Setup | O2.3 Declare allergies | registration UI for `UserProfile.allergies` | Not started | UI | 2026-07-31 |
+| Daily Loop | Food Logging | D1.1 Scan barcode | `components/scanner/Scanner.tsx` | Done | UI | 2026-07-21 |
+| Daily Loop | Food Logging | D1.1 | mock-api json-server container | Done | Infra | 2026-07-31 |
+| Daily Loop | Food Logging | D1.2 Log scanned item | `addFoodToLog` in `store/useStore.ts` | Done | Backend | 2026-07-21 |
+| Daily Loop | Food Logging | D1.3 Unrecognized barcode | `getProductByBarcode` 404 → null | Done | Backend | 2026-07-21 |
+| Daily Loop | Guardrail Evaluation | D2.1 Block on allergy | `lib/guardrails.ts` checkAllergy | Done | Backend | 2026-07-21 |
+| Daily Loop | Guardrail Evaluation | D2.1-D2.5 | unit tests `guardrails.test.ts` (Vitest) | Done | Architecture-Scaffolding | 2026-07-31 |
+| Daily Loop | Guardrail Evaluation | D2.2 Warn macro overage | `lib/guardrails.ts` checkMacro | Done | Backend | 2026-07-21 |
+| Daily Loop | Guardrail Evaluation | D2.3 Block severe overage | `lib/guardrails.ts` checkMacro | Done | Backend | 2026-07-21 |
+| Daily Loop | Guardrail Evaluation | D2.2/D2.3 | Flag macro thresholds `Proposed:` — heuristics, not clinical standards; extract named constants | Done | Backend | 2026-08-01 |
+| Daily Loop | Guardrail Evaluation | D2.7 | `MACRO_THRESHOLDS` per-goal: maintain 10%/25%, bulk 50%/no-warn, cut fallback; all `Proposed:`; RD tag required to remove | Done | Backend | 2026-08-01 |
+| Daily Loop | Guardrail Evaluation | D2.6 | `checkCalorieFloor` warns below gender floor (Proposed: 1200 F / 1500 M); `GuardrailCheckId` + `ARCHITECTURE.md` updated | Done | Backend | 2026-08-01 |
+| Daily Loop | Guardrail Evaluation | D2.8 | `checkBudget` weekly rollover: over daily+weekly→block; `weeklyBudgetUSD` in `UserProfile`; `GuardrailContext` plumbed to `Dashboard.tsx` | Done | Backend | 2026-08-01 |
+| Daily Loop | Guardrail Evaluation | D2.10 | `checkFitnessTimeline` warn-only pace check; Proposed: ACSM rates (0.75 kg/wk cut, 0.375 kg/wk bulk), N=3 min entries, 0.25 ratio floor; `GuardrailContext.weightHistory` added; maintain goal skipped | Done | Backend | 2026-08-01 |
+| Daily Loop | Guardrail Evaluation | D2.4 Flag budget overage | `lib/guardrails.ts` checkBudget | Done | Backend | 2026-07-21 |
+| Daily Loop | Guardrail Evaluation | D2.5 Block single-meal overage | `lib/guardrails.ts` checkTimeline | Done | Backend | 2026-07-21 |
+| Daily Loop | Guardrail Evaluation | D2.1-D2.5 | wire `evaluateGuardrails` into `Dashboard.tsx` (was unused) | Done | UI | 2026-07-31 |
+| Daily Loop | Dashboard | D3.1 Macro ring updates | `components/dashboard/MacroRing.tsx` | Done | UI | 2026-07-21 |
+| Daily Loop | Dashboard | D3.1 | component tests `MacroRing.test.tsx` (RTL) | Done | Architecture-Scaffolding | 2026-07-31 |
+| Daily Loop | Dashboard | D3.2 GuardrailRow per entry | `components/dashboard/GuardrailRow.tsx` | Done | UI | 2026-07-21 |
+| Daily Loop | Dashboard | D3.2 | component tests `GuardrailRow.test.tsx` (RTL) | Done | Architecture-Scaffolding | 2026-07-31 |
+| Daily Loop | (core loop) | O1.1, D1.2, D3.1 | E2E `tests/e2e/specs/core-loop.spec.ts` (Playwright) | Done | Architecture-Scaffolding | 2026-07-31 |
+| Daily Loop | (core loop) | D1.1 | `docker-compose.mock.yml` (frontend + mock-api) | Done | Infra | 2026-07-31 |
+| Daily Loop | (whole epic) | — | `docs/ARCHITECTURE.md` (component + sequence diagrams) | Done | Architecture-Scaffolding | 2026-07-31 |
+| Daily Loop | (whole epic) | — | agile hierarchy split `docs/PRD.md` + `Backlog.md` | Done | Architecture-Scaffolding | 2026-07-31 |
+| Progress | Body Metrics Tracking | P1.1 Log weight entry | no weight state in store, no page | Not started | Backend | 2026-07-21 |
+| Progress | Body Metrics Tracking | P1.2 Weight trend chart | depends on P1.1 | Not started | UI | 2026-07-21 |
+| Progress | Macro History | P2.1 Past days' macro totals | no history view | Not started | Backend | 2026-07-21 |
+| Profile | Profile Management | F1.1 Edit stats+goal | `pages/Profile.tsx` | Done | UI | 2026-07-21 |
+| Profile | Profile Management | F1.2 Email read-only | `pages/Profile.tsx` | Done | UI | 2026-07-21 |
+| Profile | Data & Privacy | F2.1 Export data | not implemented | Not started | Backend | 2026-07-21 |
+| Profile | Data & Privacy | F2.2 Delete account | not implemented | Not started | Backend | 2026-07-21 |

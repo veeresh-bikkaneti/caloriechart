@@ -1,0 +1,28 @@
+{
+  "name": "nutritrack-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "NutriTrack Express backend with Firebase and Stripe",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "firebase-admin": "^12.0.0",
+    "stripe": "^14.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "@types/cors": "^2.8.17",
+    "typescript": "~5.9.3",
+    "tsx": "^4.7.0",
+    "eslint": "^8.55.0"
+  }
+}

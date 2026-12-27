@@ -1,0 +1,40 @@
+graph TD
+  subgraph Clients
+    SPA["Web SPA<br/>React + Vite"]
+    Mobile["Native Mobile<br/>Capacitor wrap"]
+    ThirdParty["3rd-Party<br/>Integrations"]
+  end
+
+  subgraph Presentation["Presentation - NutriTrack.Api"]
+    GraphQL["HotChocolate GraphQL (BFF)"]
+    REST["REST Controllers + Swagger"]
+  end
+
+  Application["Application - NutriTrack.Application<br/>MediatR use cases, DTOs, ports<br/>(ILLMProvider, IRecipeSource, IExportFormatter)"]
+
+  Domain["Domain - NutriTrack.Domain<br/>entities, value objects, domain rules<br/>(pricing, safety) - zero dependencies"]
+
+  Infra["Infrastructure - NutriTrack.Infrastructure<br/>anti-corruption layer"]
+
+  subgraph External["External Systems"]
+    PG[("PostgreSQL<br/>4NF schema")]
+    LLM["Anthropic / OpenAI /<br/>Gemini (free tier)"]
+    Recipe["Open Food Facts /<br/>Spoonacular / Edamam"]
+    Stripe["Stripe"]
+  end
+
+  SPA -->|GraphQL| GraphQL
+  Mobile -->|GraphQL| GraphQL
+  ThirdParty -->|REST| REST
+
+  GraphQL --> Application
+  REST --> Application
+
+  Application -->|orchestrates| Domain
+  Infra -->|implements ports<br/>dependency inversion| Domain
+  Infra -->|implements ports| Application
+
+  Infra --> PG
+  Infra --> LLM
+  Infra --> Recipe
+  Infra --> Stripe
