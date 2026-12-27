@@ -64,3 +64,5 @@ Next candidate: **O2.3 allergy declaration UI** (Not started).
 | Architecture & Hardening | Restructure | H2.3 Split the backend into services with Clean Architecture layers | After H2.1 | Not started | Backend | 2026-12-27 |
 | Architecture & Hardening | Restructure | H2.4 Connect services with domain events behind an event-bus port | After H2.3 | Not started | Architecture-Scaffolding | 2026-12-27 |
 | Architecture & Hardening | Security & Quality | H1.8 Apply the cut/bulk adjustment to the daily calorie target | `Dashboard.tsx`, `lib/guardrails.ts` use raw `tdee` | Not started | Backend | 2026-12-27 |
+| Architecture & Hardening | Agent Safety | H3.1 LLM wiki over the codebase | `raw/`, `wiki/`, linter | Done | Architecture-Scaffolding | 2026-12-27 |
+| Architecture & Hardening | Agent Safety | H3.2 Enforced agent guardrails | `AGENTS.md`, checks, CI | Done | Infra | 2026-12-27 |
