@@ -53,13 +53,14 @@ Next candidate: **O2.3 allergy declaration UI** (Not started).
 | Profile | Data & Privacy | F2.1 Export data | not implemented | Not started | Backend | 2026-07-21 |
 | Profile | Data & Privacy | F2.2 Delete account | not implemented | Not started | Backend | 2026-07-21 |
 | Architecture & Hardening | Security & Quality | H1.1 Publish a clean code snapshot to GitHub | Branch `feature/initial-import`; PR waits on `main` being seeded | Done | Infra | 2026-12-27 |
-| Architecture & Hardening | Security & Quality | H1.2 Require a verified token on every API route and proxy | Next routes trust `x-user-id` or a URL/body `userId`; vision-proxy has no auth | Not started | Backend | 2026-12-27 |
+| Architecture & Hardening | Security & Quality | H1.2 Verified token on every route in the C# services; retiring apps stay undeployed | Next routes trust `x-user-id` or a URL/body `userId`; vision-proxy has no auth | Not started | Backend | 2026-12-27 |
 | Architecture & Hardening | Security & Quality | H1.3 Run guardrails before an entry is saved | `Dashboard.tsx` evaluates only after `addFoodToLog` | Not started | Backend | 2026-12-27 |
 | Architecture & Hardening | Security & Quality | H1.4 Use one guardrail engine that checks ingredients for allergens | `lib/guardrails.ts` checks the product name only | Not started | Backend | 2026-12-27 |
 | Architecture & Hardening | Security & Quality | H1.5 Fix offline sync so deletes and queued writes are not lost | client ID sent on delete; queue overwritten during replay | Not started | Backend | 2026-12-27 |
-| Architecture & Hardening | Security & Quality | H1.6 Make lint, type checks and C# API tests pass | API tests need Postgres on 5432 | Not started | Infra | 2026-12-27 |
+| Architecture & Hardening | Security & Quality | H1.6 Green checks for code we keep; C# API tests on Testcontainers | API tests need Postgres on 5432 | Not started | Infra | 2026-12-27 |
 | Architecture & Hardening | Security & Quality | H1.7 Untrack IDE, database and generated files; tidy the root | `.vs/`, `*.db`, `graphify-out/`, loose test scripts | Not started | Infra | 2026-12-27 |
 | Architecture & Hardening | Restructure | H2.1 Choose the canonical stack and approve the target design | Blocks H2.2 to H2.4 | In progress | Architecture-Scaffolding | 2026-12-27 |
 | Architecture & Hardening | Restructure | H2.2 Split the web app into a shell and feature microfrontends | After H2.1 | Not started | UI | 2026-12-27 |
 | Architecture & Hardening | Restructure | H2.3 Split the backend into services with Clean Architecture layers | After H2.1 | Not started | Backend | 2026-12-27 |
 | Architecture & Hardening | Restructure | H2.4 Connect services with domain events behind an event-bus port | After H2.3 | Not started | Architecture-Scaffolding | 2026-12-27 |
+| Architecture & Hardening | Security & Quality | H1.8 Apply the cut/bulk adjustment to the daily calorie target | `Dashboard.tsx`, `lib/guardrails.ts` use raw `tdee` | Not started | Backend | 2026-12-27 |
