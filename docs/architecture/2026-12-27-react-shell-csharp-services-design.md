@@ -96,7 +96,7 @@ One engine, in the nutrition domain, one class per check (add a check without to
 
 | Check | Result | Can the user override? |
 |---|---|---|
-| Allergy match | blocked | **No** (PRD D2.1) |
+| Allergy match | blocked | **No** (PRD D2.1; this wins over `DESIGN.md`, which lets a user confirm it away) |
 | Ingredients unknown, user has allergies | warning "couldn't check" | Yes |
 | Macro overage, severe | blocked | Yes, with confirm (PRD D2.3) |
 | Single meal over the daily target | blocked | **Proposed:** no. Open question 1 |
@@ -236,8 +236,8 @@ Each phase is its own plan and pull request (or a few). Each ends with green che
 
 ## 11. Open questions
 
-1. **Single meal bigger than the whole day's target:** can the user override? The PRD says blocked; it doesn't say "never". Draft says no override.
-2. **Calorie factors:** keep the web calculator's (cut ×0.8, bulk ×1.1)?
+1. **Single meal bigger than the whole day's target:** can the user override? The PRD says blocked; it doesn't say "never". Draft says no override. Also, `DESIGN.md` defines this "timeline" check by prep time and deadline, not meal calories. Which is it?
+2. **Calorie factors:** the web calculator says cut ×0.8 / bulk ×1.1, but only its test uses it. Users get the Node backend's 0.85 / 1.15 today. Which do we keep?
 
 Left to the builder: class names, folder details inside a layer, the CI provider's YAML, UI component layout.
 

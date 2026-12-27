@@ -34,3 +34,5 @@ obj/
 *.sw?
 .gstack/
 .tokensave
+
+__pycache__/

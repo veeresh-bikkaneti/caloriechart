@@ -1,0 +1,15 @@
+{
+  "source": "src/lib/guardrails.ts",
+  "proposedTags": 17,
+  "lines": [
+    "const MAINTAIN_THRESHOLDS = { warn: 0.10 as const, block: 0.25 as const };",
+    "bulk: { warn: null, block: 0.50 },",
+    "female: 1200,",
+    "male:   1500,",
+    "cut:  0.75,",
+    "bulk: 0.375,",
+    "const PACE_MIN_ENTRIES = 3;",
+    "const PACE_RATIO_WARN = 0.25;",
+    "? { id: 'fitness_timeline', status: 'warning', message: `Weight change pace (${actualRatePerWeek.toFixed(2)} kg/wk) is below ${Math.round(PACE_RATIO_WARN * 100)}% of planned rate (${plannedRate} kg/wk)` }"
+  ]
+}

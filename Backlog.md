@@ -65,3 +65,5 @@ Status per story from `docs/PRD.md`. Values: **Not started** / **In progress** /
 | H2.3 Split the backend into services with Clean Architecture layers | Not started | After H2.1 |
 | H2.4 Connect services with domain events behind an event-bus port | Not started | After H2.3 |
 | H1.8 Apply the cut/bulk adjustment to the daily calorie target | Not started | dashboard and guardrails compare against maintenance TDEE |
+| H3.1 LLM wiki over the codebase | Done | `raw/`, `wiki/`, `scripts/wiki_lint.py`; waits on review |
+| H3.2 Enforced agent guardrails | Done | `AGENTS.md`, `scripts/guardrails-check.mjs`, CI; make the job required to block merges |

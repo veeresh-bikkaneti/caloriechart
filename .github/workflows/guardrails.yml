@@ -1,0 +1,27 @@
+name: guardrails
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  guardrails:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      WIKI_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: node scripts/guardrails-check.mjs
+      - run: node --test scripts/*.test.mjs
+      - run: python scripts/wiki_lint.py
+      - run: python -m unittest discover -s scripts
+      - run: npm ci
+      - run: npm test
