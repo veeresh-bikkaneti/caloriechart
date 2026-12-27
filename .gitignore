@@ -36,3 +36,6 @@ obj/
 .tokensave
 
 __pycache__/
+
+# local AI session state: never publish
+.ai-context/

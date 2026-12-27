@@ -4,7 +4,7 @@ The single source of rules for every coding agent. Short on purpose: the knowled
 
 ## Read first
 1. `wiki/index.md`, then the page for the area you're touching, then only the files that page cites.
-2. `docs/architecture/2026-12-27-react-shell-csharp-services-design.md` for where the code is heading. It is a **draft** until the owner approves it.
+2. `docs/architecture/2026-12-27-react-shell-csharp-services-design.md` for where the code is heading. It is approved (ADR 0002) but **not built**.
 3. `docs/PROJECT_TRACKER.md` and `Backlog.md`. No work without a story.
 
 ## Precedence

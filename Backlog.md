@@ -60,10 +60,16 @@ Status per story from `docs/PRD.md`. Values: **Not started** / **In progress** /
 | H1.5 Fix offline sync so deletes and queued writes are not lost | Not started | client ID sent on delete; queue overwritten during replay |
 | H1.6 Green checks for code we keep; C# API tests on Testcontainers | Not started | API tests need Postgres on 5432 |
 | H1.7 Untrack IDE, database and generated files; tidy the root | Not started | `.vs/`, `*.db`, `graphify-out/`, loose test scripts |
-| H2.1 Choose the canonical stack and approve the target design | In progress | Blocks H2.2 to H2.4 |
+| H2.1 Choose the canonical stack and approve the target design | Done | Blocks H2.2 to H2.4 |
 | H2.2 Split the web app into a shell and feature microfrontends | Not started | After H2.1 |
 | H2.3 Split the backend into services with Clean Architecture layers | Not started | After H2.1 |
 | H2.4 Connect services with domain events behind an event-bus port | Not started | After H2.3 |
 | H1.8 Apply the cut/bulk adjustment to the daily calorie target | Not started | dashboard and guardrails compare against maintenance TDEE |
 | H3.1 LLM wiki over the codebase | Done | `raw/`, `wiki/`, `scripts/wiki_lint.py`; waits on review |
 | H3.2 Enforced agent guardrails | Done | `AGENTS.md`, `scripts/guardrails-check.mjs`, CI; make the job required to block merges |
+| H4.1 API tests use their own Testcontainers database | Not started | Phase 0, `docs/plans/2026-12-27-phase-0-safety-net.md` |
+| H4.2 Move the C# solution to .NET 10 | Not started | Phase 0, `docs/plans/2026-12-27-phase-0-safety-net.md` |
+| H4.3 Lint green for the React app | Not started | Phase 0, `docs/plans/2026-12-27-phase-0-safety-net.md` |
+| H4.4 CI builds and tests kept code on every PR | Not started | Phase 0, `docs/plans/2026-12-27-phase-0-safety-net.md` |
+| H5.1 Android app built with .NET MAUI | Not started | Choose the approach, then amend the design |
+| H5.2 Modern, responsive, accessible web UI on phone and desktop | Not started | Follows `DESIGN.md`; applies to every microfrontend |
