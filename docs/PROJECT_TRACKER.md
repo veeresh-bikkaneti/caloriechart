@@ -6,7 +6,7 @@ edit that finishes it (Done) — never in a later cleanup pass.
 
 ## Currently in progress
 
-H2.1: stack A chosen; waiting on design approval (PR #11). Earlier notes follow.
+Design approved. Phase 0 plan written (H4.1 to H4.4), waiting on plan review. Earlier notes follow.
 
 None. Last batch (D2.6 calorie floor, D2.7 goal-configurable macro thresholds,
 D2.8 budget weekly rollover) landed. D2.9 RED-S is blocked on `UserProfile.fatFreeMassKg`.
@@ -59,10 +59,14 @@ Next candidate: **O2.3 allergy declaration UI** (Not started).
 | Architecture & Hardening | Security & Quality | H1.5 Fix offline sync so deletes and queued writes are not lost | client ID sent on delete; queue overwritten during replay | Not started | Backend | 2026-12-27 |
 | Architecture & Hardening | Security & Quality | H1.6 Green checks for code we keep; C# API tests on Testcontainers | API tests need Postgres on 5432 | Not started | Infra | 2026-12-27 |
 | Architecture & Hardening | Security & Quality | H1.7 Untrack IDE, database and generated files; tidy the root | `.vs/`, `*.db`, `graphify-out/`, loose test scripts | Not started | Infra | 2026-12-27 |
-| Architecture & Hardening | Restructure | H2.1 Choose the canonical stack and approve the target design | Blocks H2.2 to H2.4 | In progress | Architecture-Scaffolding | 2026-12-27 |
+| Architecture & Hardening | Restructure | H2.1 Choose the canonical stack and approve the target design | Blocks H2.2 to H2.4 | Done | Architecture-Scaffolding | 2026-12-27 |
 | Architecture & Hardening | Restructure | H2.2 Split the web app into a shell and feature microfrontends | After H2.1 | Not started | UI | 2026-12-27 |
 | Architecture & Hardening | Restructure | H2.3 Split the backend into services with Clean Architecture layers | After H2.1 | Not started | Backend | 2026-12-27 |
 | Architecture & Hardening | Restructure | H2.4 Connect services with domain events behind an event-bus port | After H2.3 | Not started | Architecture-Scaffolding | 2026-12-27 |
 | Architecture & Hardening | Security & Quality | H1.8 Apply the cut/bulk adjustment to the daily calorie target | `Dashboard.tsx`, `lib/guardrails.ts` use raw `tdee` | Not started | Backend | 2026-12-27 |
 | Architecture & Hardening | Agent Safety | H3.1 LLM wiki over the codebase | `raw/`, `wiki/`, linter | Done | Architecture-Scaffolding | 2026-12-27 |
 | Architecture & Hardening | Agent Safety | H3.2 Enforced agent guardrails | `AGENTS.md`, checks, CI | Done | Infra | 2026-12-27 |
+| Architecture & Hardening | Phase 0 Safety Net | H4.1 API tests use their own Testcontainers database | see phase 0 plan | Not started | Backend | 2026-12-27 |
+| Architecture & Hardening | Phase 0 Safety Net | H4.2 Move the C# solution to .NET 10 | see phase 0 plan | Not started | Backend | 2026-12-27 |
+| Architecture & Hardening | Phase 0 Safety Net | H4.3 Lint green for the React app | see phase 0 plan | Not started | UI | 2026-12-27 |
+| Architecture & Hardening | Phase 0 Safety Net | H4.4 CI builds and tests kept code on every PR | see phase 0 plan | Not started | Infra | 2026-12-27 |
